@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "fuckFAA.aternos.me:50361",
+    "port": 50361,
     "version": "",
     "try-creative": false
   },
